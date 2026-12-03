@@ -1,0 +1,1 @@
+{"description":"One Sentence of Programmer Horror — a single-sentence horror story for programmers, entered on make.fun","name":"makefun-programmer-horror","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
